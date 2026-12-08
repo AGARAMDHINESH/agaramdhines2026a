@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { signInWithGoogle, auth } from "../lib/firebase";
 import { signInWithEmailAndPassword, createUserWithEmailAndPassword } from "firebase/auth";
-import { GraduationCap, Globe, LogIn, Mail, Shield, MessageCircle, Users, Play, Facebook, Twitter, Instagram, Apple, PlayCircle, Award, BookOpen, Home as HomeIcon, Video, UserPlus, Phone, ChevronLeft, ChevronRight, X, Menu, Megaphone, Pin, ExternalLink, Calendar, Copy, Check } from "lucide-react";
+import { GraduationCap, Globe, LogIn, Mail, Shield, MessageCircle, Users, Play, Facebook, Twitter, Instagram, Apple, PlayCircle, Award, BookOpen, Home as HomeIcon, Video, UserPlus, Phone, ChevronLeft, ChevronRight, X, Menu, Megaphone, Pin, ExternalLink, Calendar, Copy, Check, Gamepad2 } from "lucide-react";
 import { getStudents, getStaffs, getAdminSettings, getPasswordRequests, savePasswordRequests, getAnnouncements, saveStudents, saveStaffs, getHomePageContent } from "../lib/db";
 import { getUserSession, saveUserSession } from "../lib/authSession";
 import { motion, AnimatePresence } from "motion/react";
@@ -784,7 +784,7 @@ export default function Home() {
             </button>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
             {/* Admin Card */}
             <div className="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col items-center text-center group">
               <div className="w-20 h-20 bg-indigo-50 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
@@ -856,8 +856,14 @@ export default function Home() {
                 <div className="w-20 h-20 mx-auto bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                   <GraduationCap size={40} className="text-blue-600" />
                 </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-3">Students</h3>
-                <p className="text-gray-500 mb-8 flex-1">Access your classes, homework, exam results, and zoom links.</p>
+                <h3 className="text-2xl font-bold text-gray-900 mb-1">Zoom Class Students</h3>
+                <p className="text-xs font-extrabold tracking-wide text-blue-600 uppercase mb-3">(Paid)</p>
+                <div className="mb-8 flex-1 space-y-2">
+                  <p className="text-gray-500 text-sm">Access your classes, homework, exam results, and zoom links.</p>
+                  <p className="text-xs font-bold text-blue-700 bg-blue-50 border border-blue-100 rounded-lg py-1.5 px-3 inline-block">
+                    Only Zoom Class Students Login
+                  </p>
+                </div>
                 
                 {!showStudentLogin ? (
                   <div className="w-full flex flex-col gap-3">
@@ -925,7 +931,46 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Employees Card */}
+            {/* Free Users — AGARAM DHINES EDU GAMES Card (3rd) */}
+            <div className="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 border-2 border-amber-200/80 flex flex-col items-center text-center group relative overflow-hidden">
+              <div className="absolute top-4 right-4 px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 text-[10px] font-black tracking-wider uppercase">
+                EDU GAMES
+              </div>
+              <div className="w-20 h-20 bg-gradient-to-br from-amber-50 to-orange-100 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                <Gamepad2 size={40} className="text-amber-600" />
+              </div>
+              <h3 className="text-2xl font-bold text-gray-900 mb-1">Free Users</h3>
+              <p className="text-xs font-extrabold tracking-wide text-amber-700 uppercase mb-3">
+                AGARAM DHINES EDU GAMES
+              </p>
+              <p className="text-gray-500 mb-8 flex-1 text-sm">
+                Independent educational gaming portal for School Teachers &amp; Grade 06–11 Free Students with Live &amp; Scheduled Games.
+              </p>
+              <div className="w-full flex flex-col gap-3">
+                <button
+                  onClick={() => navigate("/edu-games")}
+                  className="w-full py-3 bg-gradient-to-r from-amber-500 to-orange-600 text-white font-bold rounded-xl hover:from-amber-600 hover:to-orange-700 transition-all shadow-md shadow-amber-100 flex items-center justify-center gap-2"
+                >
+                  <Gamepad2 size={20} /> Open EDU GAMES Portal
+                </button>
+                <div className="grid grid-cols-2 gap-2">
+                  <button
+                    onClick={() => navigate("/edu-games?role=student")}
+                    className="py-2.5 px-2 bg-amber-50 text-amber-800 font-bold rounded-xl hover:bg-amber-100 transition-colors border border-amber-200 text-xs"
+                  >
+                    Student Login
+                  </button>
+                  <button
+                    onClick={() => navigate("/edu-games?role=teacher")}
+                    className="py-2.5 px-2 bg-slate-900 text-white font-bold rounded-xl hover:bg-slate-800 transition-colors text-xs"
+                  >
+                    Teacher Login
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {/* Employees Card (4th) */}
             <div className="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col items-center text-center group">
               <div className="w-20 h-20 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                 <Users size={40} className="text-emerald-600" />

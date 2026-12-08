@@ -36,7 +36,8 @@ import {
   MessageSquare,
   ChevronRight,
   MessageCircle,
-  Package
+  Package,
+  Gamepad2
 } from "lucide-react";
 import WhatsAppIcon from "../../components/WhatsAppIcon";
 import LiveChat from "../../components/LiveChat";
@@ -193,6 +194,14 @@ export default function AdminDashboard() {
       name: "பார்சல் & டியூட் விநியோகம்", 
       path: "/admin/parcel-delivery", 
       icon: <Package size={18} /> 
+    },
+    {
+      name: "AGARAM DHINES EDU GAMES",
+      icon: <Gamepad2 size={18} />,
+      subItems: [
+        { name: "Free Users & பள்ளிகள் கட்டுப்பாடு", path: "/admin/edu-games-users" },
+        { name: "கேம்ஸ் & Live கட்டுப்பாடு", path: "/admin/edu-games" },
+      ]
     },
     { name: "Home Page Settings", path: "/admin/home-settings", icon: <Globe size={18} /> },
     { name: "General Settings", path: "/admin/settings", icon: <Settings size={18} /> },

@@ -1,0 +1,23 @@
+// ============================================================================
+// AGARAM DHINES EDU GAMES — VERCEL SERVERLESS CATCH-ALL ADAPTER (OPTION V1)
+// Handles `/api/edu-games/*` and `/api/edu-games/live/*` on Vercel Hobby/Pro
+// while preserving `server.ts` for local development & AI Studio preview.
+// ============================================================================
+
+import type { IncomingMessage, ServerResponse } from "http";
+import express from "express";
+import eduGamesRoutes from "../../src/server/eduGamesRoutes";
+import liveHubRoutes from "../../src/server/liveHub/liveHubRoutes";
+
+const app = express();
+app.disable("x-powered-by");
+app.use(express.json({ limit: "25mb" }));
+
+// Mount Phase 3A Live Hub first so `/api/edu-games/live/*` resolves directly
+app.use("/api/edu-games/live", liveHubRoutes);
+// Preserve all existing EDU GAMES routes under `/api/edu-games/*`
+app.use("/api/edu-games", eduGamesRoutes);
+
+export default function handler(req: IncomingMessage, res: ServerResponse) {
+  return app(req as express.Request, res as express.Response);
+}

@@ -1,13 +1,47 @@
 import express from "express";
+import fs from "fs";
 import path from "path";
-import { createServer as createViteServer } from "vite";
 import { GoogleGenAI } from "@google/genai";
+import eduGamesRoutes, { lookupPublicGamePreviewForOg } from "./src/server/eduGamesRoutes";
+
+const escapeHtmlAttr = (str: string): string =>
+  String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+
+const injectEduGameOgTags = (
+  html: string,
+  meta: { title: string; description: string; url: string }
+): string => {
+  const safeTitle = escapeHtmlAttr(meta.title);
+  const safeDesc = escapeHtmlAttr(meta.description);
+  const safeUrl = escapeHtmlAttr(meta.url);
+  const ogBlock = [
+    `<meta property="og:type" content="website" />`,
+    `<meta property="og:title" content="${safeTitle}" />`,
+    `<meta property="og:description" content="${safeDesc}" />`,
+    `<meta property="og:url" content="${safeUrl}" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:title" content="${safeTitle}" />`,
+    `<meta name="twitter:description" content="${safeDesc}" />`,
+  ].join("\n    ");
+
+  let output = html.replace(/<title>[^<]*<\/title>/i, `<title>${safeTitle}</title>`);
+  output = output.replace(/<meta\s+property="og:(title|description|url|type)"[^>]*>/gi, "");
+  output = output.replace("</head>", `    ${ogBlock}\n  </head>`);
+  return output;
+};
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   app.use(express.json({ limit: "25mb" }));
+
+  // Isolated AGARAM DHINES EDU GAMES API (separate from paid academy data)
+  app.use("/api/edu-games", eduGamesRoutes);
 
   // API Health Check
   app.get("/api/health", (req, res) => {
@@ -557,14 +591,66 @@ Output ONLY the detailed English visual prompt (around 50 to 90 words), no markd
 
   // Vite middleware for development
   if (process.env.NODE_ENV !== "production") {
+    const { createServer: createViteServer } = await import("vite");
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: "spa",
     });
+
+    // Safe OpenGraph meta injection for shared game URLs (approved PUBLIC games only)
+    app.get("/edu-games/play/:gameCode", async (req, res, next) => {
+      try {
+        const gameCode = String(req.params.gameCode || "").trim();
+        const og = await lookupPublicGamePreviewForOg(gameCode);
+        const indexPath = path.join(process.cwd(), "index.html");
+        let html = fs.readFileSync(indexPath, "utf8");
+        html = await vite.transformIndexHtml(req.originalUrl, html);
+        const meta = og
+          ? {
+              title: `${og.title} — AGARAM DHINES EDU GAMES`,
+              description: og.description,
+              url: `https://agaramdhines.lk/edu-games/play/${encodeURIComponent(og.gameCode || gameCode)}`,
+            }
+          : {
+              title: "AGARAM DHINES EDU GAMES — Sri Lanka Educational Gaming Platform",
+              description:
+                "Play interactive Tamil & Sri Lankan school curriculum educational games on AGARAM DHINES EDU GAMES.",
+              url: `https://agaramdhines.lk/edu-games/play/${encodeURIComponent(gameCode)}`,
+            };
+        res.status(200).set({ "Content-Type": "text/html" }).end(injectEduGameOgTags(html, meta));
+      } catch (e) {
+        next(e);
+      }
+    });
+
     app.use(vite.middlewares);
   } else {
     const distPath = path.join(process.cwd(), "dist");
     app.use(express.static(distPath));
+
+    app.get("/edu-games/play/:gameCode", async (req, res) => {
+      try {
+        const gameCode = String(req.params.gameCode || "").trim();
+        const og = await lookupPublicGamePreviewForOg(gameCode);
+        const html = fs.readFileSync(path.join(distPath, "index.html"), "utf8");
+        const meta = og
+          ? {
+              title: `${og.title} — AGARAM DHINES EDU GAMES`,
+              description: og.description,
+              url: `https://agaramdhines.lk/edu-games/play/${encodeURIComponent(og.gameCode || gameCode)}`,
+            }
+          : {
+              title: "AGARAM DHINES EDU GAMES — Sri Lanka Educational Gaming Platform",
+              description:
+                "Play interactive Tamil & Sri Lankan school curriculum educational games on AGARAM DHINES EDU GAMES.",
+              url: `https://agaramdhines.lk/edu-games/play/${encodeURIComponent(gameCode)}`,
+            };
+        res.status(200).set({ "Content-Type": "text/html" }).end(injectEduGameOgTags(html, meta));
+      } catch {
+        res.sendFile(path.join(distPath, "index.html"));
+      }
+    });
+
     app.get("*", (req, res) => {
       res.sendFile(path.join(distPath, "index.html"));
     });

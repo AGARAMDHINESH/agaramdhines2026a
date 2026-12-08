@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { CursorTrail } from "../../components/CursorTrail";
+import PaidStudentEduGamesSection from "../../components/eduGames/PaidStudentEduGamesSection";
 import {
   Home,
   Book,
@@ -2084,6 +2085,20 @@ export default function StudentDashboard() {
                 <span className="font-bold text-slate-800 text-sm sm:text-base text-center line-clamp-1">AI தமிழ் ஆசான்</span>
               </div>
 
+              {/* AGARAM DHINES EDU GAMES Card (Paid Student Access) */}
+              <div
+                onClick={() => handleTabSelect("edu_games")}
+                className="bg-gradient-to-br from-indigo-500/10 via-violet-500/10 to-amber-500/10 p-5 rounded-2xl shadow-sm border border-indigo-200/80 flex flex-col items-center justify-center cursor-pointer hover:shadow-md hover:-translate-y-1 transition-all group relative sm:col-span-1 md:col-span-1"
+              >
+                <span className="absolute top-2 right-2 bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-[9px] font-black px-2 py-0.5 rounded-full shadow-sm">
+                  EDU GAMES
+                </span>
+                <div className="w-14 h-14 bg-gradient-to-tr from-indigo-600 to-violet-600 text-white rounded-2xl flex items-center justify-center mb-3 shadow-md group-hover:scale-105 transition-transform">
+                  <Gamepad2 size={28} />
+                </div>
+                <span className="font-bold text-slate-800 text-sm sm:text-base text-center line-clamp-1">EDU GAMES</span>
+              </div>
+
               <div
                 onClick={() => {
                   setActiveTab("chat");
@@ -2643,6 +2658,15 @@ export default function StudentDashboard() {
             expandedFolders={expandedFolders}
             setExpandedFolders={setExpandedFolders}
             getFolderColor={getFolderColor}
+          />
+        )}
+
+        {activeTab === "edu_games" && (
+          <PaidStudentEduGamesSection
+            studentId={studentData?.id || studentData?.studentId || studentData?.phone || studentData?.email}
+            studentName={studentData?.name}
+            studentGrade={studentData?.grade}
+            isBlocked={Boolean(studentData?.zoomBlocked)}
           />
         )}
 

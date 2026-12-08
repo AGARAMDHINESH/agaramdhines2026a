@@ -58,6 +58,12 @@ import OurStory from "./pages/OurStory";
 import Careers from "./pages/Careers";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
+import EduGamesPortal from "./pages/EduGames/EduGamesPortal";
+import EduTeacherDashboard from "./pages/EduGames/TeacherDashboard";
+import EduStudentDashboard from "./pages/EduGames/StudentDashboard";
+import SharedGamePlayPage from "./pages/EduGames/SharedGamePlayPage";
+import EduGamesAdmin from "./pages/Admin/EduGamesAdmin";
+import EduGamesFreeUsersAdmin from "./pages/Admin/EduGamesFreeUsersAdmin";
 import { initDB } from "./lib/db";
 
 // Initialize mock database
@@ -83,9 +89,15 @@ export default function App() {
         <Route path="/tamil-asan" element={<TamilAsanPage />} />
         <Route path="/parcel-confirm/:id" element={<ParcelConfirmationPage />} />
         <Route path="/term-marks-submit" element={<PublicTermMarksSubmit />} />
+        <Route path="/edu-games" element={<EduGamesPortal />} />
+        <Route path="/edu-games/play/:gameCode" element={<SharedGamePlayPage />} />
+        <Route path="/edu-games/teacher" element={<EduTeacherDashboard />} />
+        <Route path="/edu-games/student" element={<EduStudentDashboard />} />
 
         <Route path="/admin" element={<AdminDashboard />}>
           <Route index element={<AdminHome />} />
+          <Route path="edu-games" element={<EduGamesAdmin />} />
+          <Route path="edu-games-users" element={<EduGamesFreeUsersAdmin />} />
           <Route path="parcel-delivery" element={<ParcelDeliveryPage />} />
           <Route path="forms" element={<Forms />} />
           <Route path="students" element={<Students />} />

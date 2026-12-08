@@ -1,0 +1,45 @@
+rules_version = '2';
+
+// ============================================================================
+// AGARAM DHINES EDU GAMES — PHASE 3A ISOLATED PREVIEW FIRESTORE SECURITY RULES
+// ============================================================================
+// Option 2A (Exclusion-Guarded Server-Only Protection):
+// - Production `/firestore.rules` remains 100% UNTOUCHED during Phase 3A Preview.
+// - Explicit `allow read, write: if false;` on `eduGamesLiveAnswers` and
+//   `eduGamesLiveAnswerKeys`, PLUS exclusion guard `!isServerOnlyEduLiveCollection`
+//   on the catch-all rule (prevents Firestore's logical-OR rule overlap bypass).
+// - Preserves 100% of Paid Academy collections and existing EDU GAMES collections.
+// - Server-side Firebase Admin SDK bypasses client rules safely using service
+//   account credentials (or isolated Firestore Emulator in preview tests).
+// ============================================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isServerOnlyEduLiveCollection(col) {
+      return col == 'eduGamesLiveAnswers'
+          || col == 'eduGamesLiveAnswerKeys';
+    }
+
+    // Server-only authoritative student answer records (anti-cheat + audit)
+    match /eduGamesLiveAnswers/{docId} {
+      allow read, write: if false;
+    }
+    match /eduGamesLiveAnswers/{docId}/{sub=**} {
+      allow read, write: if false;
+    }
+
+    // Server-only authoritative answer keys (NEVER readable by students)
+    match /eduGamesLiveAnswerKeys/{docId} {
+      allow read, write: if false;
+    }
+    match /eduGamesLiveAnswerKeys/{docId}/{sub=**} {
+      allow read, write: if false;
+    }
+
+    // Preserve all existing Paid Academy & EDU GAMES client collections
+    // while strictly excluding the two server-only live answer collections.
+    match /{collectionName}/{docId=**} {
+      allow read, write: if !isServerOnlyEduLiveCollection(collectionName);
+    }
+  }
+}

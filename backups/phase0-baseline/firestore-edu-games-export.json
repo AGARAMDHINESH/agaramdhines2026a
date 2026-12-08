@@ -1,0 +1,223 @@
+{
+  "exportedAt": "2026-12-04T15:56:38.516Z",
+  "projectId": "agaram-dhines-online-academy",
+  "collections": {
+    "eduGamesSchools": [
+      {
+        "name": "projects/agaram-dhines-online-academy/databases/(default)/documents/eduGamesSchools/edu_sch_1796304978921_affde1",
+        "fields": {
+          "schoolCode": {
+            "stringValue": "999446"
+          },
+          "teacherName": {
+            "stringValue": "dhines"
+          },
+          "schoolName": {
+            "stringValue": "pupuressa"
+          },
+          "createdAt": {
+            "stringValue": "2026-12-03T13:36:18.921Z"
+          },
+          "teacherId": {
+            "stringValue": "edu_tch_1796304978921_000ff2"
+          },
+          "id": {
+            "stringValue": "edu_sch_1796304978921_affde1"
+          }
+        },
+        "createTime": "2026-12-03T13:36:19.084377Z",
+        "updateTime": "2026-12-03T13:36:19.084377Z"
+      }
+    ],
+    "eduGamesTeachers": [
+      {
+        "name": "projects/agaram-dhines-online-academy/databases/(default)/documents/eduGamesTeachers/edu_tch_1796304978921_000ff2",
+        "fields": {
+          "createdAt": {
+            "stringValue": "2026-12-03T13:36:18.921Z"
+          },
+          "role": {
+            "stringValue": "teacher"
+          },
+          "teacherName": {
+            "stringValue": "dhines"
+          },
+          "schoolId": {
+            "stringValue": "edu_sch_1796304978921_affde1"
+          },
+          "username": {
+            "stringValue": "dhines"
+          },
+          "schoolCode": {
+            "stringValue": "999446"
+          },
+          "schoolName": {
+            "stringValue": "pupuressa"
+          },
+          "id": {
+            "stringValue": "edu_tch_1796304978921_000ff2"
+          },
+          "updatedAt": {
+            "stringValue": "2026-12-04T14:12:02.694Z"
+          },
+          "passwordHash": {
+            "stringValue": "4f761d2efb0b52008f53d19ca5e9c914:0c91a3525f7ceba882089f1cfd941c5e63aedd52b0a138599e345d56dfa894dad8f92715877f5e4cb8d5938ccf34642e51285700a6a225c4602a58fc91a274c0"
+          }
+        },
+        "createTime": "2026-12-03T13:36:19.389349Z",
+        "updateTime": "2026-12-04T14:12:02.754306Z"
+      }
+    ],
+    "eduGamesStudents": [],
+    "eduGames": [
+      {
+        "name": "projects/agaram-dhines-online-academy/databases/(default)/documents/eduGames/edu_game_1796389106264_b336ec",
+        "fields": {
+          "durationSec": {
+            "integerValue": "300"
+          },
+          "createdAt": {
+            "stringValue": "2026-12-04T12:58:26.264Z"
+          },
+          "thumbnail": {
+            "stringValue": ""
+          },
+          "mode": {
+            "stringValue": "both"
+          },
+          "schoolId": {
+            "stringValue": "edu_sch_1796304978921_affde1"
+          },
+          "jsCode": {
+            "stringValue": "\nvar DATA = {\"title\":\"பெயர் வினை\",\"description\":\"தரம் 06 மாணவர்களுக்கான பெயர்ச்சொல் மற்றும் வினைச்சொல் வகைகளைக் கற்றுக்கொள்ளும் கார் பந்தய விளையாட்டு.\",\"howToPlay\":\"ஒவ்வொரு கேள்விக்கும் சரியான விடையைத் தேர்ந்தெடுத்து உங்கள் காரை வேகமாக ஓட்டி வெற்றிக் கோட்டை அடையுங்கள்.\",\"grade\":\"Grade 06\",\"gameStyle\":\"car_race\",\"items\":[{\"prompt\":\"ஒன்றன் பெயரைக் குறிக்கும் சொல் எவ்வாறு அழைக்கப்படும்?\",\"options\":[\"பெயர்ச்சொல்\",\"வினைச்சொல்\",\"வினைமுற்று\",\"பெயரெச்சம்\"],\"correctIndex\":0,\"matchLeft\":\"ஒன்றன் பெயரைக் குறிக்கும் சொல்\",\"matchRight\":\"பெயர்ச்சொல்\",\"scrambleWord\":\"பெயர்ச்சொல்\",\"clue\":\"ஒன்றன் பெயரைக் குறிக்கும் சொல் (இது ஆறு வகைப்படும்).\",\"explanation\":\"ஒன்றன் பெயரைக் குறிக்கும் சொல் பெயர்ச்சொல் ஆகும்; இது ஆறு வகைப்படும்.\"},{\"prompt\":\"'பள்ளி, ஊர், காடு' என்பன எவ்வகைப் பெயர்ச்சொல்லைக் குறிக்கின்றன?\",\"options\":[\"காலப்பெயர்\",\"இடப்பெயர்\",\"பொருட்பெயர்\",\"குணப்பெயர்\"],\"correctIndex\":1,\"matchLeft\":\"பள்ளி, ஊர், காடு\",\"matchRight\":\"இடப்பெயர்\",\"scrambleWord\":\"இடப்பெயர்\",\"clue\":\"பள்ளி, ஊர், காடு போன்ற இடங்களைக் குறிக்கும் பெயர்ச்சொல் வகை.\",\"explanation\":\"இடங்களின் பெயரைக் குறிப்பதால் இவை இடப்பெயர் எனப்படும்.\"},{\"prompt\":\"'வட்டம், கருமை, இனிமை' என்பன எவ்வகைப் பெயர்ச்சொற்கள்?\",\"options\":[\"சினைப்பெயர்\",\"பொருட்பெயர்\",\"குணப்பெயர்\",\"காலப்பெயர்\"],\"correctIndex\":2,\"matchLeft\":\"வட்டம், கருமை, இனிமை\",\"matchRight\":\"குணப்பெயர்\",\"scrambleWord\":\"குணப்பெயர்\",\"clue\":\"வட்டம், கருமை, இனிமை போன்ற பண்புகளைக் குறிக்கும் பெயர்ச்சொல் வகை.\",\"explanation\":\"பண்பு அல்லது குணத்தைக் குறிக்கும் பெயர்ச்சொல் குணப்பெயர் ஆகும்.\"},{\"prompt\":\"'ஓட்டம், ஆடல், படித்தல்' என்பன எவ்வகைப் பெயர்ச்சொல்லுக்கு எடுத்துக்காட்டுகள்?\",\"options\":[\"தொழிற்பெயர்\",\"காலப்பெயர்\",\"இடப்பெயர்\",\"சினைப்பெயர்\"],\"correctIndex\":0,\"matchLeft\":\"ஓட்டம், ஆடல், படித்தல்\",\"matchRight\":\"தொழிற்பெயர்\",\"scrambleWord\":\"தொழிற்பெயர்\",\"clue\":\"ஓட்டம், ஆடல் போன்ற செயல்களின் பெயரைக் குறிக்கும் பெயர்ச்சொல் வகை.\",\"explanation\":\"ஒரு தொழிலின் பெயரைக் குறிக்கும் சொல் தொழிற்பெயர் எனப்படும்.\"},{\"prompt\":\"செயல் அல்லது தொழிலையும் அதன் காலத்தையும் காட்டும் சொல் எது?\",\"options\":[\"பெயர்ச்சொல்\",\"இடப்பெயர்\",\"குணப்பெயர்\",\"வினைச்சொல்\"],\"correctIndex\":3,\"matchLeft\":\"செயலையும் காலத்தையும் காட்டும் சொல்\",\"matchRight\":\"வினைச்சொல்\",\"scrambleWord\":\"வினைச்சொல்\",\"clue\":\"செயல் அல்லது தொழிலையும், அதன் காலத்தையும் காட்டும் சொல் (மூன்று வகைப்படும்).\",\"explanation\":\"செயலையும் காலத்தையும் காட்டும் சொல் வினைச்சொல் ஆகும்; இது மூன்று வகைப்படும்.\"},{\"prompt\":\"செயல் முடிந்ததைக் காட்டும் 'படித்தான், ஓடியது, மேய்ந்தது' ஆகிய சொற்கள் எவை?\",\"options\":[\"பெயரெச்சம்\",\"வினைமுற்று\",\"வினையெச்சம்\",\"தொழிற்பெயர்\"],\"correctIndex\":1,\"matchLeft\":\"படித்தான், ஓடியது, மேய்ந்தது\",\"matchRight\":\"வினைமுற்று\",\"scrambleWord\":\"வினைமுற்று\",\"clue\":\"ஒரு செயல் முடிந்ததைக் காட்டும் வினைச்சொல் வகை.\",\"explanation\":\"செயல் முடிந்ததைக் காட்டும் வினைச்சொல் வினைமுற்று எனப்படும்.\"},{\"prompt\":\"'படித்த மாணவன், ஓடிய மான்' என்பவற்றிலுள்ள 'படித்த', 'ஓடிய' என்பன எவ்வகை எச்சம்?\",\"options\":[\"வினையெச்சம்\",\"வினைமுற்று\",\"பெயரெச்சம்\",\"சினைப்பெயர்\"],\"correctIndex\":2,\"matchLeft\":\"படித்த மாணவன், ஓடிய மான்\",\"matchRight\":\"பெயரெச்சம்\",\"scrambleWord\":\"பெயரெச்சம்\",\"clue\":\"பெயர்ச்சொல்லைக் கொண்டு முடியும் எச்சம்.\",\"explanation\":\"பெயர்ச்சொல்லைக் கொண்டு முடியும் எச்சம் பெயரெச்சம் ஆகும்.\"},{\"prompt\":\"'படித்து முடித்தான், பார்த்துச் சென்றான்' என்பவற்றிலுள்ள எச்சம் எது?\",\"options\":[\"வினையெச்சம்\",\"பெயரெச்சம்\",\"வினைமுற்று\",\"பொருட்பெயர்\"],\"correctIndex\":0,\"matchLeft\":\"படித்து முடித்தான், பார்த்துச் சென்றான்\",\"matchRight\":\"வினையெச்சம்\",\"scrambleWord\":\"வினையெச்சம்\",\"clue\":\"வினைச்சொல்லைக் கொண்டு முடியும் எச்சம்.\",\"explanation\":\"வினைச்சொல்லைக் கொண்டு முடியும் எச்சம் வினையெச்சம் ஆகும்.\"}]};\n\nvar SOUND_ON = true;\nvar audioCtx = null;\nfunction playTone(freq, dur, type, vol) {\n  if (!SOUND_ON) return;\n  try {\n    var AC = window.AudioContext || window.webkitAudioContext;\n    if (!AC) return;\n    if (!audioCtx) audioCtx = new AC();\n    if (audioCtx.state === 'suspended') audioCtx.resume();\n    var osc = audioCtx.createOscillator();\n    var gain = audioCtx.createGain();\n    osc.type = type || 'sine';\n    osc.frequency.setValueAtTime(freq, audioCtx.currentTime);\n    gain.gain.setValueAtTime(vol || 0.12, audioCtx.currentTime);\n    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + (dur || 0.18));\n    osc.connect(gain);\n    gain.connect(audioCtx.destination);\n    osc.start();\n    osc.stop(audioCtx.currentTime + (dur || 0.18));\n  } catch (e) {}\n}\nfunction sfxCorrect() {\n  playTone(523.25, 0.12, 'triangle', 0.14);\n  setTimeout(function(){ playTone(659.25, 0.14, 'triangle', 0.14); }, 85);\n  setTimeout(function(){ playTone(783.99, 0.22, 'triangle', 0.15); }, 170);\n}\nfunction sfxWrong() {\n  playTone(240, 0.16, 'sawtooth', 0.09);\n  setTimeout(function(){ playTone(185, 0.22, 'sawtooth', 0.09); }, 120);\n}\nfunction sfxPop() {\n  playTone(620, 0.07, 'sine', 0.16);\n  setTimeout(function(){ playTone(920, 0.12, 'triangle', 0.14); }, 55);\n}\nfunction sfxWin() {\n  [523, 659, 784, 1046].forEach(function(f, i) {\n    setTimeout(function(){ playTone(f, 0.24, 'triangle', 0.15); }, i * 110);\n  });\n}\nfunction escHtml(s) {\n  return String(s == null ? '' : s)\n    .replace(/&/g, '&amp;')\n    .replace(/</g, '&lt;')\n    .replace(/>/g, '&gt;')\n    .replace(/\"/g, '&quot;');\n}\nfunction reportBridgeProgress(score, correct, incorrect, pct) {\n  try {\n    if (window.EduGameBridge && typeof window.EduGameBridge.reportProgress === 'function') {\n      window.EduGameBridge.reportProgress({\n        score: score,\n        correctAnswers: correct,\n        incorrectAnswers: incorrect,\n        progressPct: Math.max(0, Math.min(100, Math.round(pct)))\n      });\n    }\n  } catch (e) {}\n}\nfunction reportBridgeFinish(score, correct, incorrect, startMs) {\n  try {\n    var sec = Math.max(1, Math.round((Date.now() - startMs) / 1000));\n    if (window.EduGameBridge && typeof window.EduGameBridge.finishGame === 'function') {\n      window.EduGameBridge.finishGame({\n        score: score,\n        correctAnswers: correct,\n        incorrectAnswers: incorrect,\n        timeTakenSec: sec\n      });\n    }\n  } catch (e) {}\n}\n\nvar state = 'TITLE', idx = 0, score = 0, correct = 0, wrong = 0, rivalStep = 0, startMs = 0, locked = false, feedback = null, boosting = false;\n\nfunction carSvg(color, accent) {\n  return '<svg width=\"56\" height=\"28\" viewBox=\"0 0 56 28\" fill=\"none\">' +\n    '<rect x=\"4\" y=\"10\" width=\"46\" height=\"12\" rx=\"6\" fill=\"' + color + '\"/>' +\n    '<path d=\"M14 10L20 3H36L42 10H14Z\" fill=\"' + accent + '\"/>' +\n    '<circle cx=\"15\" cy=\"22\" r=\"5\" fill=\"#0f172a\" stroke=\"#e2e8f0\" stroke-width=\"2\"/>' +\n    '<circle cx=\"41\" cy=\"22\" r=\"5\" fill=\"#0f172a\" stroke=\"#e2e8f0\" stroke-width=\"2\"/>' +\n    '<rect x=\"46\" y=\"13\" width=\"5\" height=\"4\" rx=\"2\" fill=\"#fef08a\"/>' +\n  '</svg>';\n}\n\nfunction render() {\n  var app = document.getElementById('app');\n  var total = DATA.items.length;\n  var hud = '<div class=\"hud\">' +\n    '<div class=\"hud-title\">' + escHtml(DATA.title) + '</div>' +\n    '<div class=\"hud-stats\">' +\n      '<span>' + escHtml(DATA.grade) + '</span>' +\n      '<span>Q ' + Math.min(idx + 1, total) + '/' + total + '</span>' +\n      '<span class=\"hud-score\">Score: ' + score + '</span>' +\n      '<button class=\"mute-btn\" id=\"muteBtn\">' + (SOUND_ON ? 'Sound On' : 'Muted') + '</button>' +\n    '</div></div>';\n\n  if (state === 'TITLE') {\n    app.innerHTML = hud + '<div class=\"card-panel center-screen\">' +\n      '<div style=\"transform:scale(1.45);margin:8px 0\">' + carSvg('#f59e0b', '#fde68a') + '</div>' +\n      '<h2 style=\"margin:0;font-size:22px;font-weight:900;\">' + escHtml(DATA.title) + '</h2>' +\n      '<p style=\"margin:0;color:#cbd5e1;max-width:520px;line-height:1.6;font-size:14px;\">' + escHtml(DATA.howToPlay) + '</p>' +\n      '<div class=\"summary-row\"><span>' + total + ' Questions</span><span>•</span><span>Turbo Boost on Correct Answer</span></div>' +\n      '<button class=\"primary-btn\" id=\"startBtn\">பந்தயத்தைத் தொடங்கு (Start Race)</button>' +\n    '</div>';\n    document.getElementById('startBtn').onclick = function() {\n      state = 'PLAY'; idx = 0; score = 0; correct = 0; wrong = 0; rivalStep = 0; startMs = Date.now(); locked = false; feedback = null;\n      sfxCorrect(); render();\n    };\n  } else if (state === 'END') {\n    var won = correct >= Math.ceil(total * 0.5);\n    app.innerHTML = hud + '<div class=\"card-panel center-screen\">' +\n      '<div class=\"trophy-num\">' + score + ' pts</div>' +\n      '<h2 style=\"margin:0;font-size:22px;\">' + (won ? 'வெற்றி! பந்தயம் முடிந்தது!' : 'பந்தயம் முடிந்தது! மீண்டும் முயற்சிக்கவும்') + '</h2>' +\n      '<div class=\"summary-row\"><span>Correct: ' + correct + '/' + total + '</span><span>•</span><span>Wrong: ' + wrong + '</span></div>' +\n      '<button class=\"primary-btn\" id=\"replayBtn\">மீண்டும் விளையாடு (Play Again)</button>' +\n    '</div>';\n    document.getElementById('replayBtn').onclick = function() {\n      state = 'PLAY'; idx = 0; score = 0; correct = 0; wrong = 0; rivalStep = 0; startMs = Date.now(); locked = false; feedback = null;\n      render();\n    };\n  } else {\n    var item = DATA.items[idx];\n    var playerPct = Math.min(82, Math.round((correct / Math.max(1, total)) * 80) + 2);\n    var rivalPct = Math.min(82, Math.round((rivalStep / Math.max(1, total)) * 80) + 2);\n    var optsHtml = item.options.map(function(opt, i) {\n      var cls = 'opt-btn';\n      if (locked) {\n        if (i === item.correctIndex) cls += ' correct';\n        else if (feedback && feedback.picked === i) cls += ' wrong';\n      }\n      return '<button class=\"' + cls + '\" data-idx=\"' + i + '\" ' + (locked ? 'disabled' : '') + '>' +\n        '<span style=\"color:#94a3b8;margin-right:8px;\">' + String.fromCharCode(65 + i) + '.</span>' + escHtml(opt) +\n      '</button>';\n    }).join('');\n\n    app.innerHTML = hud +\n      '<div class=\"track-wrap\">' +\n        '<div class=\"road-lane\">' +\n          '<div class=\"lane-dashes\"></div><div class=\"finish-line\"></div>' +\n          '<div class=\"car-sprite ' + (boosting ? 'boost' : '') + '\" style=\"left:' + playerPct + '%;\">' +\n            '<div class=\"turbo-flame\"></div>' + carSvg('#f59e0b', '#fef08a') + '<span class=\"car-tag\">நீங்கள்</span>' +\n          '</div>' +\n        '</div>' +\n        '<div class=\"road-lane\">' +\n          '<div class=\"lane-dashes\"></div><div class=\"finish-line\"></div>' +\n          '<div class=\"car-sprite\" style=\"left:' + rivalPct + '%;\">' +\n            carSvg('#38bdf8', '#bae6fd') + '<span class=\"car-tag\">போட்டி கார்</span>' +\n          '</div>' +\n        '</div>' +\n      '</div>' +\n      '<div class=\"card-panel ' + (feedback && !feedback.ok ? 'shake' : '') + '\">' +\n        '<div class=\"q-meta\">கேள்வி ' + (idx + 1) + ' / ' + total + '</div>' +\n        '<div class=\"q-box\">' + escHtml(item.prompt) + '</div>' +\n        '<div class=\"opt-grid\">' + optsHtml + '</div>' +\n        (feedback ? '<div class=\"feedback-bar ' + (feedback.ok ? 'feedback-ok' : 'feedback-err') + '\">' + escHtml(feedback.msg) + '</div>' : '') +\n      '</div>';\n\n    var btns = app.querySelectorAll('.opt-btn');\n    btns.forEach(function(b) {\n      b.onclick = function() {\n        if (locked) return;\n        var picked = Number(b.getAttribute('data-idx'));\n        locked = true;\n        var isOk = picked === item.correctIndex;\n        if (isOk) {\n          correct++; score += 100; boosting = true; sfxCorrect();\n          feedback = { ok: true, picked: picked, msg: 'Turbo Boost! ' + (item.explanation || 'சரியான விடை!') };\n        } else {\n          wrong++; rivalStep += 1.15; boosting = false; sfxWrong();\n          feedback = { ok: false, picked: picked, msg: 'சரியான விடை: ' + item.options[item.correctIndex] + (item.explanation ? ' — ' + item.explanation : '') };\n        }\n        rivalStep += 0.5;\n        reportBridgeProgress(score, correct, wrong, ((idx + 1) / total) * 100);\n        render();\n        setTimeout(function() {\n          boosting = false;\n          if (idx + 1 >= total) {\n            state = 'END'; sfxWin();\n            reportBridgeFinish(score, correct, wrong, startMs);\n          } else {\n            idx++; locked = false; feedback = null;\n          }\n          render();\n        }, 1250);\n      };\n    });\n  }\n  var mb = document.getElementById('muteBtn');\n  if (mb) mb.onclick = function() { SOUND_ON = !SOUND_ON; render(); };\n}\nrender();\n"
+          },
+          "ownerName": {
+            "stringValue": "dhines"
+          },
+          "status": {
+            "stringValue": "published"
+          },
+          "visibility": {
+            "stringValue": "SCHOOL"
+          },
+          "description": {
+            "stringValue": "தரம் 06 மாணவர்களுக்கான பெயர்ச்சொல் மற்றும் வினைச்சொல் வகைகளைக் கற்றுக்கொள்ளும் கார் பந்தய விளையாட்டு."
+          },
+          "cssCode": {
+            "stringValue": "\n* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }\nhtml, body {\n  margin: 0; padding: 0; width: 100%; min-height: 100%;\n  font-family: 'Noto Sans Tamil', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;\n  background: #0b1120; color: #f8fafc;\n}\n.game-shell {\n  max-width: 780px; margin: 0 auto; padding: 14px; min-height: 100vh;\n  display: flex; flex-direction: column; gap: 12px;\n}\n.hud {\n  display: flex; align-items: center; justify-content: space-between; gap: 10px;\n  background: #111827; border: 1px solid #1f2937; border-radius: 14px;\n  padding: 10px 14px; flex-wrap: wrap;\n}\n.hud-title { font-size: 14px; font-weight: 800; color: #f8fafc; }\n.hud-stats { display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 700; color: #cbd5e1; }\n.hud-score { color: #fbbf24; }\n.mute-btn {\n  background: #1e293b; color: #e2e8f0; border: 1px solid #334155;\n  border-radius: 10px; padding: 6px 10px; font-size: 12px; font-weight: 700; cursor: pointer;\n}\n.card-panel {\n  background: #111827; border: 1px solid #1e293b; border-radius: 18px;\n  padding: 20px; box-shadow: 0 12px 30px rgba(0,0,0,0.35);\n}\n.primary-btn {\n  background: linear-gradient(135deg, #4f46e5, #6366f1); color: #fff; border: none;\n  border-radius: 12px; padding: 13px 24px; font-size: 15px; font-weight: 800;\n  cursor: pointer; min-height: 46px; transition: transform .15s, opacity .15s;\n}\n.primary-btn:hover { opacity: 0.95; }\n.primary-btn:active { transform: scale(0.98); }\n.opt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n@media (max-width: 540px) { .opt-grid { grid-template-columns: 1fr; } }\n.opt-btn {\n  background: #1e293b; color: #f8fafc; border: 2px solid #334155; border-radius: 14px;\n  padding: 13px 14px; font-size: 15px; font-weight: 700; text-align: left;\n  cursor: pointer; min-height: 50px; transition: all .15s; line-height: 1.4;\n}\n.opt-btn:hover:not(:disabled) { border-color: #818cf8; background: #26334d; }\n.opt-btn.correct { background: #064e3b; border-color: #10b981; color: #ecfdf5; }\n.opt-btn.wrong { background: #7f1d1d; border-color: #ef4444; color: #fef2f2; }\n.feedback-bar {\n  margin-top: 10px; padding: 10px 14px; border-radius: 12px; font-size: 13px;\n  font-weight: 600; line-height: 1.5; min-height: 42px; display: flex; align-items: center;\n}\n.feedback-ok { background: rgba(16,185,129,0.16); border: 1px solid rgba(16,185,129,0.45); color: #a7f3d0; }\n.feedback-err { background: rgba(239,68,68,0.16); border: 1px solid rgba(239,68,68,0.45); color: #fecaca; }\n.center-screen {\n  text-align: center; display: flex; flex-direction: column; align-items: center;\n  justify-content: center; gap: 14px; padding: 28px 18px;\n}\n.trophy-num { font-size: 42px; font-weight: 900; color: #fbbf24; }\n.summary-row { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; font-size: 14px; color: #cbd5e1; }\n@keyframes shake {\n  0%,100% { transform: translateX(0); }\n  25% { transform: translateX(-6px); }\n  75% { transform: translateX(6px); }\n}\n.shake { animation: shake 0.28s ease-in-out; }\n\n.track-wrap {\n  background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);\n  border: 1px solid #334155; border-radius: 16px; padding: 14px 16px; position: relative; overflow: hidden;\n}\n.road-lane {\n  position: relative; height: 54px; background: #182234; border-radius: 10px;\n  border: 1px solid #334155; margin-bottom: 10px; display: flex; align-items: center; overflow: hidden;\n}\n.road-lane:last-child { margin-bottom: 0; }\n.lane-dashes {\n  position: absolute; inset: 0;\n  background: repeating-linear-gradient(90deg, transparent 0 26px, rgba(255,255,255,0.14) 26px 46px);\n  height: 3px; top: 50%; transform: translateY(-50%);\n}\n.finish-line {\n  position: absolute; right: 14px; top: 0; bottom: 0; width: 10px;\n  background: repeating-linear-gradient(180deg, #fff 0 6px, #0f172a 6px 12px); opacity: 0.85;\n}\n.car-sprite {\n  position: absolute; left: 10px; transition: left 0.45s cubic-bezier(.22,1,.36,1);\n  display: flex; align-items: center; gap: 6px; z-index: 2;\n}\n.car-tag { font-size: 11px; font-weight: 800; color: #e2e8f0; background: rgba(15,23,42,0.85); padding: 2px 6px; border-radius: 6px; }\n.turbo-flame { width: 14px; height: 10px; border-radius: 50%; background: #f97316; box-shadow: 0 0 12px #fbbf24; opacity: 0; transition: opacity .2s; }\n.car-sprite.boost .turbo-flame { opacity: 1; }\n.q-box { font-size: 18px; font-weight: 800; color: #fff; line-height: 1.5; margin-bottom: 14px; }\n.q-meta { font-size: 12px; color: #94a3b8; font-weight: 700; margin-bottom: 6px; }\n"
+          },
+          "grade": {
+            "stringValue": "Grade 06"
+          },
+          "ownerId": {
+            "stringValue": "edu_tch_1796304978921_000ff2"
+          },
+          "schoolName": {
+            "stringValue": "pupuressa"
+          },
+          "updatedAt": {
+            "stringValue": "2026-12-04T12:58:26.264Z"
+          },
+          "htmlCode": {
+            "stringValue": "<div class=\"game-shell\" id=\"app\"></div>"
+          },
+          "ownerRole": {
+            "stringValue": "teacher"
+          },
+          "title": {
+            "stringValue": "பெயர் வினை"
+          },
+          "gameCode": {
+            "stringValue": "AG8K9G"
+          },
+          "id": {
+            "stringValue": "edu_game_1796389106264_b336ec"
+          }
+        },
+        "createTime": "2026-12-04T12:58:26.527075Z",
+        "updateTime": "2026-12-04T12:58:26.527075Z"
+      },
+      {
+        "name": "projects/agaram-dhines-online-academy/databases/(default)/documents/eduGames/edu_game_1796390391171_2d0f1e",
+        "fields": {
+          "ownerId": {
+            "stringValue": "edu_tch_1796304978921_000ff2"
+          },
+          "ownerRole": {
+            "stringValue": "teacher"
+          },
+          "htmlCode": {
+            "stringValue": "<div class=\"game-shell\" id=\"app\"></div>"
+          },
+          "schoolName": {
+            "stringValue": "pupuressa"
+          },
+          "updatedAt": {
+            "stringValue": "2026-12-04T13:19:51.171Z"
+          },
+          "gameCode": {
+            "stringValue": "AGBMBJ"
+          },
+          "durationSec": {
+            "integerValue": "480"
+          },
+          "ownerName": {
+            "stringValue": "dhines"
+          },
+          "mode": {
+            "stringValue": "both"
+          },
+          "visibility": {
+            "stringValue": "SCHOOL"
+          },
+          "grade": {
+            "stringValue": "Grade 10"
+          },
+          "thumbnail": {
+            "stringValue": ""
+          },
+          "jsCode": {
+            "stringValue": "\nvar DATA = {\"title\":\"நீதிப்பாடல்கள்\",\"description\":\"தரம் 10 மற்றும் 11 தமிழ் இலக்கியப் பாடத்திட்டத்தில் உள்ள ஏழு நீதிப்பாடல்களின் கருத்துகள், உவமைகள், ஆசிரியர்கள் மற்றும் சொற்பொருள்களைக் கண்டறிந்து அறிவுப் புதையலைத் திறக்கும் சாகச விளையாட்டு.\",\"howToPlay\":\"ஒவ்வொரு தீவுக் கேள்விக்கும் சரியாக விடையளித்துப் பூட்டிய புதையல் பெட்டிகளைத் திறந்து தங்க நாணயங்களைச் சேகரியுங்கள்.\",\"grade\":\"Grade 10\",\"gameStyle\":\"treasure_adventure\",\"items\":[{\"prompt\":\"நீதிநூல்கள் விளக்கும் நான்கு உறுதிப் பொருள்கள் எவை?\",\"options\":[\"அறம், பொருள், இன்பம், வீடு\",\"இயல், இசை, நாடகம், ஓவியம்\",\"குறிஞ்சி, முல்லை, மருதம், நெய்தல்\",\"மண், நீர், நெருப்பு, காற்று\"],\"correctIndex\":0,\"matchLeft\":\"நீதிநூல்கள் விளக்கும் பொருள்கள்\",\"matchRight\":\"அறம், பொருள், இன்பம், வீடு\",\"scrambleWord\":\"உறுதிப்பொருள்\",\"clue\":\"அறம், பொருள், இன்பம், வீடு ஆகிய நான்கும் இப்பெயரால் அழைக்கப்படும்.\",\"explanation\":\"அறம், பொருள், இன்பம், வீடு எனும் உறுதிப் பொருள் நான்கினையும் விளக்கி மனித வாழ்வின் செம்மைக்கு உதவுபவை நீதிநூல்களாகும்.\"},{\"prompt\":\"'தண்டாமரையின் உடன் பிறந்தும்' எனும் பாடலில் 'மண்டூகம்' என்பது எதனைக் குறிக்கும்?\",\"options\":[\"வண்டு\",\"தவளை\",\"மீன்\",\"கொக்கு\"],\"correctIndex\":1,\"matchLeft\":\"மண்டூகம் என்பதன் பொருள்\",\"matchRight\":\"தவளை\",\"scrambleWord\":\"தவளை\",\"clue\":\"தாமரைக் குளத்தில் வாழ்ந்தும் அதன் தேனை அருந்த அறியாத உயிரினம்.\",\"explanation\":\"விவேக சிந்தாமணிப் பாடலில் 'மண்டூகம்' என்பது தாமரை நீரில் வாழ்ந்தும் அதன் தேனை உண்ண அறியாத தவளையைக் குறிக்கின்றது.\"},{\"prompt\":\"விவேக சிந்தாமணிப் பாடலில் காட்டிலிருந்து வந்து தாமரைத் தேனை உண்ணும் வண்டுக்கு உவமிக்கப்பட்டவர்கள் யார்?\",\"options\":[\"கல்லாதவர்கள்\",\"அறிவுடையோர்\",\"புல்லர்கள்\",\"மன்னர்கள்\"],\"correctIndex\":1,\"matchLeft\":\"தாமரைத் தேன் உண்ணும் வண்டு\",\"matchRight\":\"கற்றோரை நாடி உறவாடும் அறிவுடையோர்\",\"scrambleWord\":\"குளிர்ச்சி\",\"clue\":\"'தண்டேன்' என்பதில் உள்ள 'தண்' எனும் சொல்லின் பொருள்.\",\"explanation\":\"நல்லோரைக் கண்டவுடன் நற்பண்புகளை அறிந்து நட்பு கொண்டு வாழும் அறிவுடையோரே காட்டிலிருந்து வந்து தாமரைத் தேனை உண்ணும் வண்டுக்கு உவமிக்கப்பட்டுள்ளனர்.\"},{\"prompt\":\"அதிவீரராம பாண்டியனால் இயற்றப்பட்ட 'வெற்றி வேற்கை' நூலின் மறுபெயர் யாது?\",\"options\":[\"மூதுரை\",\"நறுந்தொகை\",\"நாலடியார்\",\"திரிகடுகம்\"],\"correctIndex\":1,\"matchLeft\":\"வெற்றி வேற்கையின் மறுபெயர்\",\"matchRight\":\"நறுந்தொகை\",\"scrambleWord\":\"நறுந்தொகை\",\"clue\":\"அதிவீரராம பாண்டியன் இயற்றிய வெற்றி வேற்கை நூலின் இன்னொரு பெயர்.\",\"explanation\":\"அதிவீரராம பாண்டியரால் இயற்றப்பட்ட வெற்றி வேற்கை என்னும் நீதிநூல் 'நறுந்தொகை' என்றும் அழைக்கப்படுகின்றது.\"},{\"prompt\":\"வெற்றி வேற்கைப் பாடலின்படி நாற்படையும் மன்னரும் தங்குவதற்கு நிழல் தந்து உதவும் மரம் எது?\",\"options\":[\"பனைமரம்\",\"ஆலமரம்\",\"வேப்பமரம்\",\"தென்னைமரம்\"],\"correctIndex\":1,\"matchLeft\":\"நுண்ணிய விதையிலிருந்து பெரும் நிழல் தருவது\",\"matchRight\":\"ஆலமரம்\",\"scrambleWord\":\"ஆலமரம்\",\"clue\":\"மீன் முட்டையிலும் சிறிய விதையிலிருந்து வளர்ந்து நாற்படைக்கும் மன்னருக்கும் நிழல் தரும் மரம்.\",\"explanation\":\"உயரமாக வளர்ந்தாலும் பனைமரம் ஒருவருக்குக் கூட நிழல் தராது; ஆனால் நுண்ணிய விதையிலிருந்து வளரும் ஆலமரம் நாற்படையும் மன்னரும் தங்க நிழல் தரும்.\"},{\"prompt\":\"ஔவையார் இயற்றிய 'வாக்குண்டாம்' பாடலில் 'உறுமீன்' எனக் குறிப்பிடப்படும் சொல்லின் பொருள் யாது?\",\"options\":[\"சிறிய மீன்\",\"பெரிய மீன்\",\"ஓடும் மீன்\",\"வண்ண மீன்\"],\"correctIndex\":1,\"matchLeft\":\"உறுமீன் என்பதன் பொருள்\",\"matchRight\":\"பெரிய மீன்\",\"scrambleWord\":\"மூதுரை\",\"clue\":\"ஔவையார் எழுதிய 'வாக்குண்டாம்' எனும் நூலின் மறுபெயர்.\",\"explanation\":\"வாக்குண்டாம் பாடலில் 'உறு' என்பது 'பெரிய' எனும் பொருள் தரும் உரிச்சொல்லாதலால் 'உறுமீன்' என்பது பெரிய மீனைக் குறிக்கும்.\"},{\"prompt\":\"'திரிகடுகம்' எனும் நூலை இயற்றிய ஆசிரியர் யார்?\",\"options\":[\"நல்லாதனார்\",\"பூதஞ்சேந்தனார்\",\"சமண முனிவர்கள்\",\"புலவர் மணி ஷரிபுதீன்\"],\"correctIndex\":0,\"matchLeft\":\"திரிகடுகம் நூலின் ஆசிரியர்\",\"matchRight\":\"நல்லாதனார்\",\"scrambleWord\":\"நல்லாதனார்\",\"clue\":\"சுக்கு, மிளகு, திப்பிலி போல மூன்று அறக்கருத்துகளைக் கூறும் நூலின் ஆசிரியர்.\",\"explanation\":\"சுக்கு, மிளகு, திப்பிலி ஆகிய மூன்று மருந்துப் பொருள்களைப் போல ஒவ்வொரு பாடலிலும் மூன்று நற்கருத்துகளைக் கூறும் திரிகடுகத்தை நல்லாதனார் இயற்றினார்.\"},{\"prompt\":\"'கணக்காயர் இல்லாத ஊரும்' எனும் திரிகடுகப் பாடலில் 'கணக்காயர்' என்போர் யார்?\",\"options\":[\"மருத்துவர்\",\"ஆசிரியர்\",\"மன்னர்\",\"வணிகர்\"],\"correctIndex\":1,\"matchLeft\":\"கணக்காயர் என்பதன் பொருள்\",\"matchRight\":\"அறிவுநூல் கற்றுத் தரும் ஆசிரியர்\",\"scrambleWord\":\"கணக்காயர்\",\"clue\":\"ஊரில் இல்லாவிட்டால் நன்மை பயக்காது எனத் திரிகடுகம் கூறும் அறிவுநூல் கற்பிப்பவர்.\",\"explanation\":\"அறிவுநூல்களைக் கற்றுத் தரும் ஆசிரியர்களையே திரிகடுகப் பாடல் 'கணக்காயர்' எனக் குறிப்பிடுகின்றது.\"},{\"prompt\":\"புலவர் மணி ஷரிபுதீனின் 'உப்பிலாக் கஞ்சியினை...' எனும் முதுமொழி வெண்பாப் பாடல் எதனை மாளிகையாகக் கூறுகின்றது?\",\"options\":[\"பட்டாடையை\",\"மனநிறைவை\",\"அறுசுவை உணவை\",\"பனையோலைப் பாயை\"],\"correctIndex\":1,\"matchLeft\":\"மனங்கொண்டது மாளிகை\",\"matchRight\":\"கிடைத்ததைக் கொண்டு வாழும் மனநிறைவு\",\"scrambleWord\":\"மாளிகை\",\"clue\":\"கிடைத்ததைக் கொண்டு மனநிறைவுடன் வாழ்வோர்க்கு மனம் எதற்கு ஒப்பாகும் என முதுமொழி வெண்பா கூறுகிறது?\",\"explanation\":\"உப்பிலாக் கஞ்சி, கிழிந்த ஆடை, பனையோலைப் பாய் ஆகியவற்றைக் கொண்டும் மனத்திருப்தியுடன் வாழ்வோர்க்கு மனநிறைவே உயர்ந்த மாளிகையாகும்.\"},{\"prompt\":\"சமண முனிவர்கள் பாடிய நாலடியார் பாடலில் 'நாய் அனையார்' என உவமிக்கப்படுவோர் யார்?\",\"options\":[\"நன்றி மறந்து பழிவாங்குவோர்\",\"நன்றியுணர்வு உடையோர்\",\"கற்றார் முன் கல்வி உரைப்போர்\",\"அறிவில்லாத புல்லர்கள்\"],\"correctIndex\":1,\"matchLeft\":\"நாலடியாரில் நாய் அனையார்\",\"matchRight\":\"நன்றியுணர்வு உடையோர்\",\"scrambleWord\":\"பூதஞ்சேந்தனார்\",\"clue\":\"'கற்றார் முன் கல்வி உரைத்தல் மிக இனிதே' எனும் இனியவை நாற்பது பாடலை இயற்றியவர்.\",\"explanation\":\"எசமான் கோபித்து வேல் எறிந்தாலும் வாலாட்டும் நாயைப் போல நன்றியுணர்வு உடையோருடன் நட்பு கொள்ள வேண்டும் என நாலடியார் கூறுகின்றது.\"}]};\n\nvar SOUND_ON = true;\nvar audioCtx = null;\nfunction playTone(freq, dur, type, vol) {\n  if (!SOUND_ON) return;\n  try {\n    var AC = window.AudioContext || window.webkitAudioContext;\n    if (!AC) return;\n    if (!audioCtx) audioCtx = new AC();\n    if (audioCtx.state === 'suspended') audioCtx.resume();\n    var osc = audioCtx.createOscillator();\n    var gain = audioCtx.createGain();\n    osc.type = type || 'sine';\n    osc.frequency.setValueAtTime(freq, audioCtx.currentTime);\n    gain.gain.setValueAtTime(vol || 0.12, audioCtx.currentTime);\n    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + (dur || 0.18));\n    osc.connect(gain);\n    gain.connect(audioCtx.destination);\n    osc.start();\n    osc.stop(audioCtx.currentTime + (dur || 0.18));\n  } catch (e) {}\n}\nfunction sfxCorrect() {\n  playTone(523.25, 0.12, 'triangle', 0.14);\n  setTimeout(function(){ playTone(659.25, 0.14, 'triangle', 0.14); }, 85);\n  setTimeout(function(){ playTone(783.99, 0.22, 'triangle', 0.15); }, 170);\n}\nfunction sfxWrong() {\n  playTone(240, 0.16, 'sawtooth', 0.09);\n  setTimeout(function(){ playTone(185, 0.22, 'sawtooth', 0.09); }, 120);\n}\nfunction sfxPop() {\n  playTone(620, 0.07, 'sine', 0.16);\n  setTimeout(function(){ playTone(920, 0.12, 'triangle', 0.14); }, 55);\n}\nfunction sfxWin() {\n  [523, 659, 784, 1046].forEach(function(f, i) {\n    setTimeout(function(){ playTone(f, 0.24, 'triangle', 0.15); }, i * 110);\n  });\n}\nfunction escHtml(s) {\n  return String(s == null ? '' : s)\n    .replace(/&/g, '&amp;')\n    .replace(/</g, '&lt;')\n    .replace(/>/g, '&gt;')\n    .replace(/\"/g, '&quot;');\n}\nfunction reportBridgeProgress(score, correct, incorrect, pct) {\n  try {\n    if (window.EduGameBridge && typeof window.EduGameBridge.reportProgress === 'function') {\n      window.EduGameBridge.reportProgress({\n        score: score,\n        correctAnswers: correct,\n        incorrectAnswers: incorrect,\n        progressPct: Math.max(0, Math.min(100, Math.round(pct)))\n      });\n    }\n  } catch (e) {}\n}\nfunction reportBridgeFinish(score, correct, incorrect, startMs) {\n  try {\n    var sec = Math.max(1, Math.round((Date.now() - startMs) / 1000));\n    if (window.EduGameBridge && typeof window.EduGameBridge.finishGame === 'function') {\n      window.EduGameBridge.finishGame({\n        score: score,\n        correctAnswers: correct,\n        incorrectAnswers: incorrect,\n        timeTakenSec: sec\n      });\n    }\n  } catch (e) {}\n}\n\nvar state = 'TITLE', idx = 0, score = 0, correct = 0, wrong = 0, coins = 0, startMs = 0, locked = false, feedback = null, outcomes = [];\n\nfunction render() {\n  var app = document.getElementById('app');\n  var total = DATA.items.length;\n  var hud = '<div class=\"hud\">' +\n    '<div class=\"hud-title\">' + escHtml(DATA.title) + '</div>' +\n    '<div class=\"hud-stats\">' +\n      '<span>Island ' + Math.min(idx + 1, total) + '/' + total + '</span>' +\n      '<span class=\"hud-score\">Gold: ' + coins + '</span>' +\n      '<button class=\"mute-btn\" id=\"muteBtn\">' + (SOUND_ON ? 'Sound On' : 'Muted') + '</button>' +\n    '</div></div>';\n\n  if (state === 'TITLE') {\n    app.innerHTML = hud + '<div class=\"card-panel center-screen\">' +\n      '<h2 style=\"margin:0;font-size:22px;font-weight:900;\">' + escHtml(DATA.title) + '</h2>' +\n      '<p style=\"margin:0;color:#cbd5e1;max-width:520px;line-height:1.6;font-size:14px;\">' + escHtml(DATA.howToPlay) + '</p>' +\n      '<div class=\"summary-row\"><span>' + total + ' Treasure Chests to Unlock</span></div>' +\n      '<button class=\"primary-btn\" id=\"startBtn\">புதையல் பயணத்தைத் தொடங்கு (Start Quest)</button>' +\n    '</div>';\n    document.getElementById('startBtn').onclick = function() {\n      state = 'PLAY'; idx = 0; score = 0; correct = 0; wrong = 0; coins = 0; outcomes = []; startMs = Date.now(); locked = false; feedback = null;\n      sfxCorrect(); render();\n    };\n  } else if (state === 'END') {\n    app.innerHTML = hud + '<div class=\"card-panel center-screen\">' +\n      '<div class=\"trophy-num\">' + coins + ' Gold</div>' +\n      '<h2 style=\"margin:0;font-size:22px;\">புதையல் வேட்டை நிறைவடைந்தது!</h2>' +\n      '<div class=\"summary-row\"><span>Chests Unlocked: ' + correct + '/' + total + '</span><span>•</span><span>Score: ' + score + '</span></div>' +\n      '<button class=\"primary-btn\" id=\"replayBtn\">மீண்டும் விளையாடு (Play Again)</button>' +\n    '</div>';\n    document.getElementById('replayBtn').onclick = function() {\n      state = 'PLAY'; idx = 0; score = 0; correct = 0; wrong = 0; coins = 0; outcomes = []; startMs = Date.now(); locked = false; feedback = null;\n      render();\n    };\n  } else {\n    var item = DATA.items[idx];\n    var mapHtml = DATA.items.map(function(_, i) {\n      var cls = 'map-node';\n      var label = String(i + 1);\n      if (outcomes[i] === 'ok') { cls += ' opened'; label = '★'; }\n      else if (outcomes[i] === 'err') { cls += ' failed'; label = '✕'; }\n      else if (i === idx) { cls += ' current'; }\n      return '<div class=\"' + cls + '\">' + label + '</div>';\n    }).join('');\n\n    var optsHtml = item.options.map(function(opt, i) {\n      var cls = 'opt-btn';\n      if (locked) {\n        if (i === item.correctIndex) cls += ' correct';\n        else if (feedback && feedback.picked === i) cls += ' wrong';\n      }\n      return '<button class=\"' + cls + '\" data-idx=\"' + i + '\" ' + (locked ? 'disabled' : '') + '>' + escHtml(opt) + '</button>';\n    }).join('');\n\n    app.innerHTML = hud +\n      '<div class=\"quest-map\"><div style=\"font-size:11px;font-weight:800;color:#86efac;margin-bottom:6px;\">TREASURE TRAIL</div><div class=\"map-nodes\">' + mapHtml + '</div></div>' +\n      '<div class=\"card-panel ' + (feedback && !feedback.ok ? 'shake' : '') + '\">' +\n        '<div style=\"font-size:12px;font-weight:700;color:#fbbf24;margin-bottom:6px;\">Chest #' + (idx + 1) + ' Challenge</div>' +\n        '<div class=\"q-box\">' + escHtml(item.prompt) + '</div>' +\n        '<div class=\"opt-grid\">' + optsHtml + '</div>' +\n        (feedback ? '<div class=\"feedback-bar ' + (feedback.ok ? 'feedback-ok' : 'feedback-err') + '\">' + escHtml(feedback.msg) + '</div>' : '') +\n      '</div>';\n\n    app.querySelectorAll('.opt-btn').forEach(function(b) {\n      b.onclick = function() {\n        if (locked) return;\n        var picked = Number(b.getAttribute('data-idx'));\n        locked = true;\n        if (picked === item.correctIndex) {\n          correct++; score += 100; coins += 50; outcomes[idx] = 'ok'; sfxCorrect();\n          feedback = { ok: true, picked: picked, msg: 'புதையல் திறந்தது! +50 தங்க நாணயங்கள். ' + (item.explanation || '') };\n        } else {\n          wrong++; outcomes[idx] = 'err'; sfxWrong();\n          feedback = { ok: false, picked: picked, msg: 'பூட்டு திறக்கவில்லை! சரியான விடை: ' + item.options[item.correctIndex] };\n        }\n        reportBridgeProgress(score, correct, wrong, ((idx + 1) / total) * 100);\n        render();\n        setTimeout(function() {\n          if (idx + 1 >= total) {\n            state = 'END'; sfxWin();\n            reportBridgeFinish(score, correct, wrong, startMs);\n          } else {\n            idx++; locked = false; feedback = null;\n          }\n          render();\n        }, 1250);\n      };\n    });\n  }\n  var mb = document.getElementById('muteBtn');\n  if (mb) mb.onclick = function() { SOUND_ON = !SOUND_ON; render(); };\n}\nrender();\n"
+          },
+          "id": {
+            "stringValue": "edu_game_1796390391171_2d0f1e"
+          },
+          "title": {
+            "stringValue": "நீதிப்பாடல்கள்"
+          },
+          "schoolId": {
+            "stringValue": "edu_sch_1796304978921_affde1"
+          },
+          "description": {
+            "stringValue": "தரம் 10 மற்றும் 11 தமிழ் இலக்கியப் பாடத்திட்டத்தில் உள்ள ஏழு நீதிப்பாடல்களின் கருத்துகள், உவமைகள், ஆசிரியர்கள் மற்றும் சொற்பொருள்களைக் கண்டறிந்து அறிவுப் புதையலைத் திறக்கும் சாகச விளையாட்டு."
+          },
+          "createdAt": {
+            "stringValue": "2026-12-04T13:19:51.171Z"
+          },
+          "cssCode": {
+            "stringValue": "\n* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }\nhtml, body {\n  margin: 0; padding: 0; width: 100%; min-height: 100%;\n  font-family: 'Noto Sans Tamil', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;\n  background: #0b1120; color: #f8fafc;\n}\n.game-shell {\n  max-width: 780px; margin: 0 auto; padding: 14px; min-height: 100vh;\n  display: flex; flex-direction: column; gap: 12px;\n}\n.hud {\n  display: flex; align-items: center; justify-content: space-between; gap: 10px;\n  background: #111827; border: 1px solid #1f2937; border-radius: 14px;\n  padding: 10px 14px; flex-wrap: wrap;\n}\n.hud-title { font-size: 14px; font-weight: 800; color: #f8fafc; }\n.hud-stats { display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 700; color: #cbd5e1; }\n.hud-score { color: #fbbf24; }\n.mute-btn {\n  background: #1e293b; color: #e2e8f0; border: 1px solid #334155;\n  border-radius: 10px; padding: 6px 10px; font-size: 12px; font-weight: 700; cursor: pointer;\n}\n.card-panel {\n  background: #111827; border: 1px solid #1e293b; border-radius: 18px;\n  padding: 20px; box-shadow: 0 12px 30px rgba(0,0,0,0.35);\n}\n.primary-btn {\n  background: linear-gradient(135deg, #4f46e5, #6366f1); color: #fff; border: none;\n  border-radius: 12px; padding: 13px 24px; font-size: 15px; font-weight: 800;\n  cursor: pointer; min-height: 46px; transition: transform .15s, opacity .15s;\n}\n.primary-btn:hover { opacity: 0.95; }\n.primary-btn:active { transform: scale(0.98); }\n.opt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n@media (max-width: 540px) { .opt-grid { grid-template-columns: 1fr; } }\n.opt-btn {\n  background: #1e293b; color: #f8fafc; border: 2px solid #334155; border-radius: 14px;\n  padding: 13px 14px; font-size: 15px; font-weight: 700; text-align: left;\n  cursor: pointer; min-height: 50px; transition: all .15s; line-height: 1.4;\n}\n.opt-btn:hover:not(:disabled) { border-color: #818cf8; background: #26334d; }\n.opt-btn.correct { background: #064e3b; border-color: #10b981; color: #ecfdf5; }\n.opt-btn.wrong { background: #7f1d1d; border-color: #ef4444; color: #fef2f2; }\n.feedback-bar {\n  margin-top: 10px; padding: 10px 14px; border-radius: 12px; font-size: 13px;\n  font-weight: 600; line-height: 1.5; min-height: 42px; display: flex; align-items: center;\n}\n.feedback-ok { background: rgba(16,185,129,0.16); border: 1px solid rgba(16,185,129,0.45); color: #a7f3d0; }\n.feedback-err { background: rgba(239,68,68,0.16); border: 1px solid rgba(239,68,68,0.45); color: #fecaca; }\n.center-screen {\n  text-align: center; display: flex; flex-direction: column; align-items: center;\n  justify-content: center; gap: 14px; padding: 28px 18px;\n}\n.trophy-num { font-size: 42px; font-weight: 900; color: #fbbf24; }\n.summary-row { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; font-size: 14px; color: #cbd5e1; }\n@keyframes shake {\n  0%,100% { transform: translateX(0); }\n  25% { transform: translateX(-6px); }\n  75% { transform: translateX(6px); }\n}\n.shake { animation: shake 0.28s ease-in-out; }\n\n.quest-map {\n  background: linear-gradient(135deg, #132a1e 0%, #0f172a 100%);\n  border: 1px solid #1e402f; border-radius: 16px; padding: 14px;\n}\n.map-nodes {\n  display: flex; align-items: center; gap: 8px; overflow-x: auto; padding: 6px 2px;\n}\n.map-node {\n  min-width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center;\n  justify-content: center; font-size: 13px; font-weight: 900; border: 2px solid #334155;\n  background: #1e293b; color: #94a3b8; flex-shrink: 0; transition: all .25s;\n}\n.map-node.current { border-color: #fbbf24; background: rgba(251,191,36,0.2); color: #fef08a; transform: scale(1.08); }\n.map-node.opened { border-color: #10b981; background: #065f46; color: #fde68a; }\n.map-node.failed { border-color: #ef4444; background: #7f1d1d; color: #fecaca; }\n.q-box { font-size: 18px; font-weight: 800; color: #fff; line-height: 1.5; margin-bottom: 14px; }\n"
+          },
+          "status": {
+            "stringValue": "published"
+          }
+        },
+        "createTime": "2026-12-04T13:19:51.582316Z",
+        "updateTime": "2026-12-04T13:19:51.582316Z"
+      }
+    ],
+    "eduGamesLiveSessions": [],
+    "eduGamesParticipants": [],
+    "eduGamesResults": [],
+    "eduGamesSchedules": []
+  },
+  "counts": {
+    "eduGamesSchools": 1,
+    "eduGamesTeachers": 1,
+    "eduGamesStudents": 0,
+    "eduGames": 2,
+    "eduGamesLiveSessions": 0,
+    "eduGamesParticipants": 0,
+    "eduGamesResults": 0,
+    "eduGamesSchedules": 0
+  }
+}
